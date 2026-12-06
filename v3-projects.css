@@ -4698,3 +4698,43 @@ body > .site-footer {
     padding-bottom: 8px;
   }
 }
+/* 휴대폰: 일곱 줄로 쌓이던 바닥글을 몇 줄로 (이름·Family Site / 버전·제작자·저작권·약관). 글자는 12px 체계를 지킨다 */
+@media (max-width: 760px) {
+  body > .site-footer {
+    grid-template-columns: 1fr auto;
+    gap: 4px 10px;
+  }
+  body > .site-footer .footer-brand {
+    grid-column: 1;
+    grid-row: 1;
+    gap: 6px;
+  }
+  body > .site-footer .footer-brand strong {
+    font-size: 16px;
+  }
+  body > .site-footer .footer-family {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  body > .site-footer .footer-family summary {
+    min-height: 28px;
+    padding: 0 10px;
+  }
+  body > .site-footer .footer-meta {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    gap: 2px 6px;
+  }
+  body > .site-footer .footer-meta,
+  body > .site-footer .footer-meta span,
+  body > .site-footer .footer-meta small,
+  body > .site-footer .footer-legal {
+    font-size: 12px;
+  }
+  body > .site-footer .footer-meta small {
+    width: auto;
+  }
+  body > .site-footer .footer-legal {
+    margin-left: 0;
+  }
+}
