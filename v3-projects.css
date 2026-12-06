@@ -4683,3 +4683,18 @@ details.account-menu[open] > summary::after {
     display: none;
   }
 }
+
+/* 2026-12-06 푸터 틀고정: 스크롤해도 화면 바닥에 붙어 있고, 끝까지 내리면 제자리에 놓인다. 위아래 여백은 28px에서 줄임 (사용자: "푸터 여백을 좀 줄이고 틀고정해") */
+body > .site-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 30;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+@media (max-width: 760px) {
+  body > .site-footer {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+}
