@@ -4740,7 +4740,7 @@ body > .site-footer {
 }
 
 /* ONHARU 공통 푸터 색·폭 (Cubestow) */
-:root{--of-bg:#101512;--of-fg:#fff;--of-sub:#c3cfc8;--of-muted:#8d9d94;--of-line:rgba(255,255,255,.12);--of-btn:#4d6257;--of-max:9999px;--of-gutter:18px}
+:root{--of-bg:#101512;--of-fg:#fff;--of-sub:#c3cfc8;--of-muted:#8d9d94;--of-line:rgba(255,255,255,.12);--of-btn:#4d6257;--of-max:1440px;--of-gutter:18px}
 /* ONHARU 공통 푸터 v1 (2026-12-06)
    모든 ONHARU 사이트가 이 블록을 똑같이 쓴다. 원본: Minwon/notes/onharu-footer/onharu-footer.css
    사이트마다 바꾸는 것은 :root 변수(색·내용 폭)뿐이다. 높이·여백·글자 크기·배치는 여기서만 고친다.
