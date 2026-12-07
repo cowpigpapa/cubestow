@@ -21,7 +21,8 @@ test('public SEO files expose canonical crawl targets', async () => {
     read('build.mjs')
   ]);
   assert.match(robots, /Sitemap: https:\/\/cubestow\.onharu\.app\/sitemap\.xml/);
-  assert.match(sitemap, /https:\/\/cubestow\.onharu\.app\/samples/);
+  // /samples는 앱 안 화면이라 HTML의 표준 주소가 / 다. 사이트맵에 넣으면 Search Console이 "대체 페이지"로 잡는다(2026-12-07)
+  assert.doesNotMatch(sitemap, /cubestow\.onharu\.app\/samples/);
   assert.match(index, /application\/ld\+json/);
   assert.match(samples, /rel="canonical" href="https:\/\/cubestow\.onharu\.app\/samples"/);
   assert.match(build, /'robots\.txt'/);
